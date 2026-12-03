@@ -1,0 +1,5 @@
+Aktualizace MM – prosinec 2026
+Před aktualizací stáhněte zálohu v Nastavení. Rozbalte ZIP a nahrajte všechny soubory do kořene existujícího GitHub repozitáře Diary-MM. Potvrďte Commit changes. Neměňte adresu webu ani nemažte data prohlížeče.
+Domů: výchozí aktuální týden; Nastavení > Domovská stránka. Vlastní období: 0 znamená dnes, maximálně 365 dní na každou stranu.
+Pracovní kalendář: v hlavním menu. Na mobilu lze tabulku posouvat vodorovně, nebo otevřít jednotlivý den. Klepnutím na časové pole se otevře formátovaný editor; záznam se ukládá tlačítkem Uložit. Priorita a naladění se ukládají při změně.
+Kontrola: syntaxe všech JS souborů ověřena Node.js. Vizuální a dotykové testy na telefonu nebyly provedeny. Před nasazením doporučujeme zálohu a kontrolu na zařízení.
