@@ -1,2 +1,7 @@
-Diář MM – prosincová aktualizace 2
-Zálohujte data v Nastavení. Rozbalte ZIP a nahrajte všechny soubory do hlavní složky existujícího repozitáře Diary-MM. Potvrďte Commit changes. Adresa a klíč lokálního úložiště zůstávají stejné. Nové: rychlé akce, hledání, poznámky k období, výraznější datum, PNG ikony. Kontrola syntaxe provedena; test prohlížeče blokován prostředím. Před smazáním staré verze ověřte funkčnost.
+DIÁŘ MM 2.0 – aktualizace
+1. V původním diáři stáhněte zálohu v Nastavení.
+2. Rozbalte ZIP a nahrajte všechny soubory do kořene stávajícího GitHub repozitáře Diary-MM. Přepište stejnojmenné soubory, nemažte repozitář.
+3. Po nasazení otevřete původní adresu a obnovte stránku.
+4. Zkontrolujte původní události a poznámky. Původní nákup se při prvním použití převede do seznamu Původní Nákup. Nový systém používá stejný klíč úložiště.
+5. Offline režim vyžaduje první úspěšné načtení přes HTTPS. Počasí vyžaduje internet.
+Kontrola: syntaxe všech JS souborů. Test v prohlížeči byl blokován prostředím. Neověřeno na Androidu/iOS. Původní moduly zachovány, nejde o úplný přepis aplikace.
