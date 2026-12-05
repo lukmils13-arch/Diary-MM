@@ -1,0 +1,1 @@
+2.2.2: samostatná boční nabídka, šest spodních tlačítek, přístup k odkazům a návodům. Záloha a obnova přes nastavení. Původní datový klíč a ikony zachovány. Kontrola syntaxe všech JS a ZIP provedena. Chromium blokuje navigaci i na lokální testovací adresu (ERR_BLOCKED_BY_ADMINISTRATOR), proto funkční a vizuální test není potvrzen. Před nasazením zálohujte data.

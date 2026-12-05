@@ -1,0 +1,1 @@
+2.2.1: Oprava kolize původního bočního panelu s dolní navigací. Nový cache identifikátor. Datový klíč beze změny. Test syntaxe JS úspěšný.
